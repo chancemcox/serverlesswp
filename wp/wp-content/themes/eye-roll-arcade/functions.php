@@ -82,7 +82,7 @@ function era_trim_to_160($text) {
 }
 
 function era_meta_description() {
-    $default = 'Funny dad-joke shirts, desk mats, mugs and gifts from Apparel is How Eye Roll. Shop programmer humor, 90s kid gear and Christmas jokes — printed on demand and shipped worldwide.';
+    $default = 'Funny dad-joke shirts, desk mats, mugs and gifts from Apparel is How Eye Roll. Shop programmer humor, 90s kid gear and Christmas jokes — shipped worldwide.';
     if (is_product_category()) {
         $term = get_queried_object();
         if ($term && !empty($term->description)) {
@@ -90,7 +90,7 @@ function era_meta_description() {
         }
     }
     if (function_exists('is_shop') && is_shop()) {
-        return 'Shop funny shirts, desk mats, mugs and gifts from Apparel is How Eye Roll — dad jokes, programmer humor, 90s nostalgia and Christmas groaners, printed on demand.';
+        return 'Shop funny shirts, desk mats, mugs and gifts from Apparel is How Eye Roll — dad jokes, programmer humor, 90s nostalgia and Christmas groaners.';
     }
     if (is_singular('product') && function_exists('wc_get_product')) {
         $product = wc_get_product(get_the_ID());
@@ -106,7 +106,7 @@ function era_meta_description() {
     }
     if (is_page()) {
         if (is_page('about')) {
-            return 'About Apparel is How Eye Roll: funny dad-joke shirts, programmer humor tees, 90s nostalgia gifts, desk mats and mugs, printed on demand and shipped worldwide.';
+            return 'About Apparel is How Eye Roll: funny dad-joke shirts, programmer humor tees, 90s nostalgia gifts, desk mats and mugs, shipped worldwide.';
         }
         $excerpt = get_the_excerpt();
         if ($excerpt) { return era_trim_to_160($excerpt); }

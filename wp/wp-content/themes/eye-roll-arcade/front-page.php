@@ -66,7 +66,7 @@ $era_products = array(
 <section class="section">
   <div class="wrap">
     <h2>FRESH OFF THE PRESS</h2>
-    <p class="sub">Printed on demand and shipped to your door. Every design starts as a joke somebody groaned at.</p>
+    <p class="sub">Shipped straight to your door. Every design starts as a joke somebody groaned at.</p>
     <div class="grid">
       <?php foreach ($era_products as $p) : ?>
       <article class="card">
@@ -86,7 +86,7 @@ $era_products = array(
   <div class="wrap">
     <div class="about-strip">
       <h2>BORN IN THE 90S. STILL NOT OVER IT.</h2>
-      <p>Apparel is How Eye Roll makes gear for people who rewound tapes with a pencil, debugged code before it was cool, and believe a dad joke is a love language. Every item is printed on demand &mdash; no warehouses, no waste, just jokes delivered.</p>
+      <p>Apparel is How Eye Roll makes gear for people who rewound tapes with a pencil, debugged code before it was cool, and believe a dad joke is a love language. Every item is made just for you &mdash; no warehouses, no waste, just jokes delivered.</p>
       <div class="btns">
         <a class="btn btn-ghost" href="<?php echo esc_url(ERA_ETSY_SHOP); ?>">VISIT THE ETSY SHOP</a>
       </div>
