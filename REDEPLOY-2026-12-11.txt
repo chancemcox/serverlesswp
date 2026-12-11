@@ -1,0 +1,1 @@
+Redeploy trigger 2026-12-11: promote Customizable homepage chip (main 785db63) after deployment did not take.
