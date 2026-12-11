@@ -54,6 +54,7 @@ $era_products = array(
         <a class="chip" href="<?php echo esc_url(home_url('/product-category/dad-jokes/')); ?>">Dad Jokes</a>
         <a class="chip" href="<?php echo esc_url(home_url('/product-category/programmer-humor/')); ?>">Programmer Humor</a>
         <a class="chip" href="<?php echo esc_url(home_url('/product-category/child-of-the-90s/')); ?>">90s Kid</a>
+        <a class="chip" href="<?php echo esc_url(home_url('/product-category/customizable/')); ?>">Customizable</a>
         <a class="chip" href="<?php echo esc_url(home_url('/product-category/christmas/')); ?>">Christmas</a>
       </div>
     </div>
