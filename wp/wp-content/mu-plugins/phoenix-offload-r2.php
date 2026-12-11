@@ -51,13 +51,16 @@ if (
 				'use-bucket-acls'        => false,
 				'copy-to-s3'             => true,
 				// Delivery: rewrite media URLs and serve them from the bucket's
-				// public r2.dev domain. The "other" delivery provider allows a
-				// custom delivery domain; the default "storage" provider does not.
+				// custom domain. (The public r2.dev domain is rate-limited and
+				// non-production per Cloudflare; media.apparelishoweyeroll.com
+				// is attached to the wp-upload bucket as a custom domain.)
+				// The "other" delivery provider allows a custom delivery
+				// domain; the default "storage" provider does not.
 				'serve-from-s3'          => true,
 				'force-https'            => true,
 				'delivery-provider'      => 'other',
 				'enable-delivery-domain' => true,
-				'delivery-domain'        => 'pub-8f92a8543bd1415994d6dcabff88ad1a.r2.dev',
+				'delivery-domain'        => 'media.apparelishoweyeroll.com',
 			)
 		)
 	);
