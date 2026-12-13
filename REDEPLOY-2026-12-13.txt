@@ -1,0 +1,1 @@
+Redeploy trigger 2026-12-13: apparelishoweyeroll.com returning 502 NO_RESPONSE_FROM_FUNCTION; redeploying identical code per site-watch repair.
